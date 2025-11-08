@@ -169,6 +169,6 @@ def parse_spk(filename, output_folder="exported_objs"):
 # Execution from terminal
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("Usage: python spk_parser.py <file.SPK>")
+        print("Usage: python SPKToOBJ.py <file.SPK>")
         sys.exit(1)
     parse_spk(sys.argv[1])
